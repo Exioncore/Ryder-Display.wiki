@@ -32,5 +32,23 @@ this is a numeric value specifying the radius of the corner in the _CornerProgre
 `metric`:
 this keyword contains a subschema with keywords:
 - `name`: this keyword is either an array with the tree path to the desired metric or a string starting with the character * specifying the name of the desired _computed__metric_
-- `bounds`: this keyword is a 2 elements array specifying the minimum and maximum value covered by the _CornerProgressBar_. The element can either be a number or a string starting with the character * specifying the name of variable it refers to in the file _settings.json_
+- `bounds`: this keyword is a 2 elements array specifying the minimum and maximum value covered by the _CornerProgressBar_. The element can either be a number or a string starting with the character * specifying the name of variable it refers to in the file _settings.json_  
 
+Example:  
+```json
+{
+  "title": "GPU Power",
+  "type": "CornerProgressBar",
+  "pos": [ "d+5", "d+16" ],
+  "size": [ 280, 190 ],
+  "alignment": 5,
+  "colors": [ "#e1ea0e", "#141414" ],
+  "direction": [ 4, 8 ],
+  "thickness": 14,
+  "cornerRadius": 50,
+  "metric": {
+    "name": [ "msi", "Power" ],
+    "bounds": [ 0, "*gpu_max_power" ]
+  }
+}
+```
