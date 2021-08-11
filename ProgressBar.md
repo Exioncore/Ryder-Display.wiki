@@ -23,7 +23,7 @@ this keyword is a 2 elements string array which specifies the html color of the 
 this keyword is a string containing css code used to style the _ProgressBar_.
 
 `direction`:
-this keyword is a number which specifies the fill direction of the _ProgressBar_. (Default value is **4**)  
+this keyword is a number which specifies the fill direction of the _ProgressBar_. (Default value is **6**)  
 ![](https://i.imgur.com/P97lEsW.png)
 
 `thickness`:
