@@ -55,6 +55,7 @@ Example:
   "direction": [ 4, 8 ],
   "thickness": 14,
   "cornerRadius": 50,
+  "gap": 2,
   "metric": {
     "name": [ "msi", "Power" ],
     "bounds": [ 0, "*gpu_max_power" ]
