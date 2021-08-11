@@ -1,0 +1,36 @@
+`title`:
+this keyword is a string specifying the name of the component.                                                                **DEBUGGING PURPOSES ONLY**
+
+`type`:
+this keyword is a string which must be set to **CornerProgressBar**
+
+`pos`:
+this keyword is a 2 elements array specifying the x and y position of the component. Array element types:  
+- **number**: this represent the position of the component as well as the eventual position of reference for the next component
+- **string**: a string must contain a number which will be added to the latest reference position. If the number/sign is preceded by the letter d then the reference position for the next component will not change.
+
+`size`:
+this keyword is a 2 elements number array specifying the width and height of the component
+
+`alignment`:
+this keyword is a number which specifies the alignment of the component relative to the specified _pos_. (Default value is **7**)  
+![](https://i.imgur.com/UunIlmV.png)
+
+`colors`:
+this keyword is a 2 elements string array which specifies the html color of the filled and unfilled portions of the _CornerProgressBar_ 
+
+`direction`:
+this keyword is a 2 elements number array which specifies the fill direction of the _CornerProgressBar_. (Default value is **4**, **8** )  
+![](https://i.imgur.com/P97lEsW.png)
+
+`thickness`:
+this is a numeric value specifying the thickness of the _CornerProgressBar_
+
+`cornerRadius`:
+this is a numeric value specifying the radius of the corner in the _CornerProgressBar_
+
+`metric`:
+this keyword contains a subschema with keywords:
+- `name`: this keyword is either an array with the tree path to the desired metric or a string starting with the character * specifying the name of the desired _computed__metric_
+- `bounds`: this keyword is a 2 elements array specifying the minimum and maximum value covered by the _CornerProgressBar_. The element can either be a number or a string starting with the character * specifying the name of variable it refers to in the file _settings.json_
+
