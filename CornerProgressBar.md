@@ -32,7 +32,13 @@ this is a numeric value specifying the radius of the corner in the _CornerProgre
 `metric`:
 this keyword contains a subschema with keywords:
 - `name`: this keyword is either an array with the tree path to the desired metric or a string starting with the character * specifying the name of the desired _computed__metric_
-- `bounds`: this keyword is a 2 elements array specifying the minimum and maximum value covered by the _CornerProgressBar_. The element can either be a number or a string starting with the character * specifying the name of variable it refers to in the file _settings.json_  
+- `bounds`: this keyword is a 2 elements array specifying the minimum and maximum value covered by the _CornerProgressBar_. The element can either be a number or a string if we want to refer to variables in the file _settings.json_.  
+The following operations are supported (each operator between variables and/or numbers must be preceded and followed by a space):  
+<space><space>- Negation of variable value. Example: -*var_1  
+<space><space>- Addition between numbers and/or variables. Example: *var_1 + *var_2  
+<space><space>- Subtraction between numbers and/or variables. Example: *var_1 - *var_2  
+<space><space>- Multiplication between numbers and/or variables. Example: *var_1 * *var_2  
+<space><space>- Division between numbers and/or variables. Example: *var_1 / 100  
 
 Example:  
 ```json
