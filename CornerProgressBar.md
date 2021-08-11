@@ -24,10 +24,13 @@ this keyword is a 2 elements number array which specifies the fill direction of 
 ![](https://i.imgur.com/P97lEsW.png)
 
 `thickness`:
-this is a numeric value specifying the thickness of the _CornerProgressBar_
+this keyword is a number specifying the thickness of the _CornerProgressBar_
 
 `cornerRadius`:
-this is a numeric value specifying the radius of the corner in the _CornerProgressBar_
+this keyword is a number specifying the radius of the corner in the _CornerProgressBar_
+
+`gap`:
+this keyword is a number specifying the spacing between the horizontal/vertical _ProgressBar_ and the _RoundProgressBar_. (Default value is **2**)
 
 `metric`:
 this keyword contains a subschema with keywords:
