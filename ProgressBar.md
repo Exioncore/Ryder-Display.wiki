@@ -27,7 +27,7 @@ this keyword is a number which specifies the fill direction of the _ProgressBar_
 ![](https://i.imgur.com/P97lEsW.png)
 
 `thickness`:
-this is a numeric value specifying the thickness of the _ProgressBar_
+this keyword is a number which specifies the thickness of the _ProgressBar_
 
 `metric`:
 this keyword contains a subschema with keywords:
