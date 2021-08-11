@@ -5,7 +5,7 @@ this keyword is a string specifying the name of the component.                  
 this keyword is a string which must be set to **CornerProgressBar**
 
 `pos`:
-this keyword is a 2 elements array specifying the x and y position of the component. Array element types:  
+this keyword is a 2 elements array specifying the x and y position of the component. Valid array element types:  
 - **number**: this represent the position of the component as well as the eventual position of reference for the next component
 - **string**: a string must contain a number which will be added to the latest reference position. If the number/sign is preceded by the letter d then the reference position for the next component will not change.
 
