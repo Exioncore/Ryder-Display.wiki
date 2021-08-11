@@ -23,7 +23,7 @@ this keyword is a 2 elements string array which specifies the html color of the 
 this keyword is a 2 elements number array which specifies the starting and ending angle. The order of the angles defines the filling direction being either clockwise or counterclockwise.
 
 `thickness`:
-this is a numeric value specifying the thickness of the _RoundProgressBar_
+this keyword is a number which specifies the thickness of the _RoundProgressBar_
 
 `metric`:
 this keyword contains a subschema with keywords:
